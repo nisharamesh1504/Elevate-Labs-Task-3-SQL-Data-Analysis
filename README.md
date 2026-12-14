@@ -1,69 +1,56 @@
-# E-Commerce Sales and Customer Behaviour Analysis Using MySQL
+# Elevate Labs – Task 3: SQL Data Analysis
 
 ## Project Overview
+This project was completed as part of the Elevate Labs Data Analyst Internship. The objective is to analyze an E-commerce dataset using SQL to extract meaningful business insights.
 
-This project was completed as part of Task 3 – SQL for Data Analysis during the Elevate Labs Data Analyst Internship.
-
-The objective is to analyse real-world e-commerce data using MySQL and demonstrate SQL techniques for extracting meaningful business insights.
-
-## Tools Used
-
-- MySQL
-- OneCompiler – Online MySQL Editor
-- GitHub
+## Objectives
+- Retrieve and filter data using SQL.
+- Analyze customer purchasing behavior.
+- Understand sales and payment patterns.
+- Perform data aggregation and table joins.
+- Improve query efficiency.
 
 ## Dataset
+Brazilian E-commerce Public Dataset by Olist.
 
-Brazilian E-Commerce Public Dataset by Olist.
+## Tools and Technologies
+- SQL
+- Relational Database
+- GitHub
+- E-commerce Dataset
 
-Source: https://www.kaggle.com/datasets/olistbr/brazilian-ecommerce
-
-A subset of 50 orders containing 282 related records across six tables was used to accommodate online compiler limitations.
-
-## Database Tables
-
-- Customers
-- Orders
-- Order Items
-- Products
-- Payments
-- Category Translation
-
-## SQL Concepts Implemented
-
-- SELECT, WHERE, ORDER BY and GROUP BY
-- Aggregate functions: SUM, AVG, MIN, MAX and COUNT
-- INNER JOIN, LEFT JOIN and RIGHT JOIN
+## SQL Concepts Covered
+- SELECT
+- WHERE
+- ORDER BY
+- GROUP BY
+- HAVING
+- INNER JOIN
+- LEFT JOIN
 - Subqueries
-- SQL Views
-- Index Creation
-- Query Execution Plan using EXPLAIN
+- Aggregate Functions
+- Views
+- Handling NULL Values
+- Query Optimization
 
-## Business Analysis Performed
+## Project Contents
+- SQL analysis queries
+- E-commerce dataset
+- Query output screenshots
 
-- Total product sales revenue
-- Average product selling price
-- Customer and order analysis
-- Order status distribution
-- Product sales performance
-- Payment method analysis
-- Highest payment identification
-- Query optimization
+## Learning Outcomes
+- Practical knowledge of SQL queries.
+- Understanding of relational databases.
+- Business data analysis and interpretation.
+- Data extraction and manipulation skills.
+- SQL query optimization techniques.
 
-## Repository Contents
+## Internship Details
+- Organization: Elevate Labs
+- Role: Data Analyst Intern
+- Task: 3 – SQL for Data Analysis
 
-- Ecommerce_SQL_Analysis.sql – Database setup and 20 SQL analysis tasks.
-- Screenshots – SQL execution results.
-- README.md – Project documentation.
+## Author
+Nisha
 
-## Key Learning Outcomes
-
-- Relational database management
-- SQL query writing
-- Data extraction and manipulation
-- E-commerce business analysis
-- Database indexing and query optimization
-
-## Conclusion
-
-This project demonstrates the practical application of MySQL in analysing real-world e-commerce data and generating business insights. The analysis is limited to the selected sample and does not represent the entire Olist dataset.
+Aspiring Data Analyst | M.Sc. Statistics
